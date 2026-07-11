@@ -1,0 +1,458 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Changa:wght@200..800&family=Jomhuria&family=Kufam:ital,wght@0,400..900;1,400..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    transition: 0.3s;
+    font-family: "cairo",sans-serif;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #121212;
+    color: #eaeaea;
+}
+
+header{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2rem;
+    margin-bottom: 5%;
+}
+
+#ctrl{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 7rem;
+}
+
+#ctrl button{
+    border: none;
+    border-radius: 100%;
+    padding: 10px;
+    width: 50px;
+    height: 50px;
+    background-color: #1f1f1f;
+    color: #eaeaea;
+    cursor: pointer;
+}
+
+#ctrl button:hover{
+    background-color: #ffffff;
+    color: #000000;
+    box-shadow: 0 0 20px #ffffff;
+}
+
+#ctrl button:active{
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 0 0 20px #ffcc00;
+    transform: scale(0.9) translateY(0.5rem);
+    transition: 0.1s;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 40%;
+}
+
+nav h3{
+    color: #bdbdbd;
+    font-weight: 500;
+}
+
+nav button{
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.15rem;
+    width: 4.5rem;
+    background-color: #1f1f1f;
+    color: #eaeaea;
+    cursor: pointer;
+}
+
+nav button:hover{
+    background-color: #ffffff;
+    color: #000000;
+    box-shadow: 0 0 20px #ffffff;
+}
+
+nav button:active{
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 0 0 20px #ffcc00;
+    transform: scale(0.9) translateY(0.5rem);
+    transition: 0.1s;
+}
+
+#Welcome{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+#profileImg{
+    border-radius: 100%;
+    width: 300px;
+    height: 300px;
+    margin-top: 3%;
+    margin-bottom: 7%;
+}
+
+#Welcome h3{
+    color: #ffcc00;
+    margin-bottom: 19%;
+}
+
+#AboutMe{
+    width: 90%;
+}
+
+#AboutMe h4{
+    color: #ffcc00;
+}
+
+#AboutMe h1{
+    color: #ffffff;
+}
+
+#AboutMe span{
+    color: #ff4d4d;
+}
+
+#skills{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#Sh1{
+    color: #ffffff;
+    margin-top: 10%;
+    margin-bottom: 5%;
+}
+
+#skills > div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 85%;
+    background-color: #1b1b1b;
+    border-radius: 25px;
+    padding: 5%;
+    margin-bottom: 5%;
+}
+
+#skills > div div{
+    color: #eaeaea;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#skills > div div h1{
+    margin-bottom: 15%;
+    color: #ffffff;
+}
+
+#skills > div img{
+    width: 300px;
+    height: 300px;
+    background-color: #2a2a2a;
+    padding: 10px;
+    border-radius: 25px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.08);
+}
+
+#Projects{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10%;
+}
+
+.projectContainer{
+    margin-bottom: 5%;
+    width: 90%;
+    border-radius: 15px;
+    padding: 3%;
+    margin-top: 5%;
+    box-shadow: 0 0 25px white;
+}
+
+.projectSubject{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2a2a2a;
+    border-radius: 15px;
+    margin-bottom: 5%;
+    color: #ffcc00;
+}
+
+.projectInfo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.projectLang{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.projectLang h3{
+    color:#ff4d4d
+}
+
+.projectT_W{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.projectT_W h3{
+    color: #ff4d4d;
+}
+
+.project_W{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.project_T{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.downloadProject{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.downloadProject button{
+    border: none;
+    padding: 10px;
+    margin-top: 15%;
+    background-color: #ff4d4d;
+    color: #ffcc00;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.downloadProject button:hover{
+    box-shadow: 0 0 25px white;
+}
+
+.downloadProject button:active{
+    background-color: rgb(132, 0, 255);
+    color: white;
+    transform: scale(0.9);
+    transition: 0.1s;
+}
+
+#Contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10%;
+    width: 100%;
+}
+
+#socialMedia{
+    margin-top: 5%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#socialMedia img{
+    width: 64px;
+    height: 64px;
+    cursor: pointer;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    margin-top: 20%;
+    color: #ffcc00;
+}
+
+.red{
+    color: #ff4d4d;
+}
+
+/* -------------------- RESPONSIVE SYSTEM (هواتف فقط) -------------------- */
+@media (max-width: 768px) {
+    /* 1. إظهار الناف مجدداً مع تصغير حجمها */
+    nav{
+        display: none;
+    }
+    /* 2. ضبط الويلكم: الصورة في الثلث العلوي (تقريباً 30% من الشاشة) والنصوص أسفلها */
+    #Welcome {
+        min-height: 100vh;
+        justify-content: flex-start;
+        padding-top: 8vh;  /* مسافة من الأعلى */
+    }
+    #profileImg {
+        width: 160px;
+        height: 160px;
+        margin-top: 2vh;
+        margin-bottom: 1.5rem;
+    }
+    #Welcome h3 {
+        margin-bottom: 2rem;
+    }
+
+    /* 3. زيادة الفواصل الرأسية بين ديفات المهارات والمشاريع */
+    #skills > div {
+        margin-bottom: 2.5rem;
+        width: 92%;
+        padding: 1.8rem;
+        flex-direction: column;
+        text-align: center;
+    }
+    #skills > div div {
+        width: 100%;
+        order: 2;
+    }
+    #skills > div img {
+        order: 1;
+        margin-bottom: 1.5rem;
+        width: 140px;
+        height: 140px;
+    }
+
+    .projectContainer {
+        margin-bottom: 2.5rem;
+        margin-top: 1.5rem;
+        width: 92%;
+        padding: 1.2rem;
+    }
+
+    /* 4. منع خروج زر التحميل وأي نص من الـ div */
+    .projectInfo {
+        flex-direction: column;
+        gap: 1.8rem;
+        align-items: stretch;
+    }
+    .projectLang, .projectT_W, .downloadProject {
+        width: 100%;
+        text-align: center;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+    .projectT_W {
+        align-items: center;
+        gap: 0.8rem;
+    }
+    .downloadProject button {
+        width: 90%;
+        max-width: 260px;
+        margin-top: 0.5rem;
+        padding: 10px 12px;
+        font-size: 0.85rem;
+        white-space: normal;
+        word-break: keep-all;
+        display: inline-block;
+        overflow: hidden;
+    }
+    .projectSubject h1 {
+        font-size: 1.3rem;
+        text-align: center;
+        word-break: break-word;
+    }
+
+    /* 5. تذييل أفقي مع تصغير النصوص */
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        margin-top: 10%;
+        font-size: 0.75rem;
+    }
+    footer h1, footer h3 {
+        font-size: 0.75rem;
+    }
+    #socialMedia {
+        width: 80%;
+        gap: 1.2rem;
+    }
+    #socialMedia img {
+        width: 42px;
+        height: 42px;
+    }
+    #AboutMe h4 {
+        font-size: 0.9rem;
+    }
+}
+
+/* تحسينات إضافية للشاشات الصغيرة جداً */
+@media (max-width: 480px) {
+    nav{
+        display: none;
+    }
+    #profileImg {
+        width: 120px;
+        height: 120px;
+        margin-top: 3vh;
+    }
+    #Welcome {
+        padding-top: 6vh;
+    }
+    #skills > div img {
+        width: 100px;
+        height: 100px;
+    }
+    .projectContainer {
+        padding: 0.9rem;
+    }
+    .downloadProject button {
+        width: 100%;
+        max-width: 220px;
+        font-size: 0.75rem;
+        padding: 8px 10px;
+    }
+    footer {
+        font-size: 0.65rem;
+    }
+    footer h1, footer h3 {
+        font-size: 0.65rem;
+    }
+}

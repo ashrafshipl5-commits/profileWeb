@@ -1,0 +1,420 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Changa:wght@200..800&family=Jomhuria&family=Kufam:ital,wght@0,400..900;1,400..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    transition: 0.3s;
+    font-family: "cairo", sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f5f7fc;   /* خلفية فاتحة جداً */
+    color: #1e2a3a;              /* نص غامق مائل للأزرق الداكن */
+}
+
+header {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2rem;
+    margin-bottom: 5%;
+}
+
+#ctrl {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 7rem;
+}
+
+#ctrl button {
+    border: none;
+    border-radius: 100%;
+    padding: 10px;
+    width: 50px;
+    height: 50px;
+    background-color: #e2e8f0;
+    color: #1e2a3a;
+    cursor: pointer;
+}
+
+#ctrl button:hover {
+    background-color: #ffffff;
+    color: #000000;
+    box-shadow: 0 0 20px #cbd5e1;
+}
+
+#ctrl button:active {
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 0 0 20px #ffcc00;
+    transform: scale(0.9) translateY(0.5rem);
+    transition: 0.1s;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 40%;
+}
+
+nav h3 {
+    color: #64748b;
+    font-weight: 500;
+}
+
+nav button {
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.15rem;
+    width: 4.5rem;
+    background-color: #e2e8f0;
+    color: #0f172a;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #ffffff;
+    color: #000000;
+    box-shadow: 0 0 20px #94a3b8;
+}
+
+nav button:active {
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 0 0 20px #ffcc00;
+    transform: scale(0.9) translateY(0.5rem);
+    transition: 0.1s;
+}
+
+#Welcome {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+#profileImg {
+    border-radius: 100%;
+    width: 300px;
+    height: 300px;
+    margin-top: 3%;
+    margin-bottom: 7%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+#Welcome h3 {
+    color: #eab308;  /* أصفر محافظ على التباين */
+    margin-bottom: 19%;
+}
+
+#AboutMe {
+    width: 90%;
+}
+
+#AboutMe h4 {
+    color: #ca8a04;
+}
+
+#AboutMe h1 {
+    color: #0f172a;
+}
+
+#AboutMe span {
+    color: #ef4444;
+}
+
+#skills {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#Sh1 {
+    color: #0f172a;
+    margin-top: 10%;
+    margin-bottom: 5%;
+}
+
+#skills > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 85%;
+    background-color: #ffffff;
+    border-radius: 25px;
+    padding: 5%;
+    margin-bottom: 5%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+#skills > div div {
+    color: #334155;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#skills > div div h1 {
+    margin-bottom: 15%;
+    color: #0f172a;
+}
+
+#skills > div img {
+    width: 300px;
+    height: 300px;
+    background-color: #f8fafc;
+    padding: 10px;
+    border-radius: 25px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+#Projects {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10%;
+}
+
+.projectContainer {
+    margin-bottom: 5%;
+    width: 90%;
+    border-radius: 15px;
+    padding: 3%;
+    margin-top: 5%;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+.projectSubject {
+    width: 100%;
+    height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f1f5f9;
+    border-radius: 15px;
+    margin-bottom: 5%;
+    color: #ca8a04;
+}
+
+.projectInfo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.projectLang h3 {
+    color: #ef4444;
+}
+
+.projectT_W h3 {
+    color: #ef4444;
+}
+
+.downloadProject button {
+    border: none;
+    padding: 10px;
+    margin-top: 15%;
+    background-color: #ef4444;
+    color: #fef9c3;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.downloadProject button:hover {
+    box-shadow: 0 0 25px #dc2626;
+}
+
+.downloadProject button:active {
+    background-color: #3b82f6;
+    color: white;
+    transform: scale(0.9);
+    transition: 0.1s;
+}
+
+#Contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10%;
+    width: 100%;
+}
+
+#socialMedia {
+    margin-top: 5%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#socialMedia img {
+    width: 64px;
+    height: 64px;
+    cursor: pointer;
+    filter: drop-shadow(0 2px 5px rgba(0,0,0,0.1));
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    margin-top: 20%;
+    color: #ca8a04;
+}
+
+.red {
+    color: #ef4444;
+}
+
+/* -------------------- RESPONSIVE SYSTEM (identical to original but for light mode) -------------------- */
+@media (max-width: 768px) {
+    nav{
+        display: none;
+    }
+    #Welcome {
+        min-height: 100vh;
+        justify-content: flex-start;
+        padding-top: 8vh;
+    }
+    #profileImg {
+        width: 160px;
+        height: 160px;
+        margin-top: 2vh;
+        margin-bottom: 1.5rem;
+    }
+    #Welcome h3 {
+        margin-bottom: 2rem;
+    }
+
+    #skills > div {
+        margin-bottom: 2.5rem;
+        width: 92%;
+        padding: 1.8rem;
+        flex-direction: column;
+        text-align: center;
+    }
+    #skills > div div {
+        width: 100%;
+        order: 2;
+    }
+    #skills > div img {
+        order: 1;
+        margin-bottom: 1.5rem;
+        width: 140px;
+        height: 140px;
+    }
+
+    .projectContainer {
+        margin-bottom: 2.5rem;
+        margin-top: 1.5rem;
+        width: 92%;
+        padding: 1.2rem;
+    }
+
+    .projectInfo {
+        flex-direction: column;
+        gap: 1.8rem;
+        align-items: stretch;
+    }
+    .projectLang, .projectT_W, .downloadProject {
+        width: 100%;
+        text-align: center;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+    .projectT_W {
+        align-items: center;
+        gap: 0.8rem;
+    }
+    .downloadProject button {
+        width: 90%;
+        max-width: 260px;
+        margin-top: 0.5rem;
+        padding: 10px 12px;
+        font-size: 0.85rem;
+        white-space: normal;
+        word-break: keep-all;
+        display: inline-block;
+        overflow: hidden;
+    }
+    .projectSubject h1 {
+        font-size: 1.3rem;
+        text-align: center;
+        word-break: break-word;
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        margin-top: 10%;
+        font-size: 0.75rem;
+    }
+    footer h1, footer h3 {
+        font-size: 0.75rem;
+    }
+    #socialMedia {
+        width: 80%;
+        gap: 1.2rem;
+    }
+    #socialMedia img {
+        width: 42px;
+        height: 42px;
+    }
+    #AboutMe h4 {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    nav{
+        display: none;
+    }    #profileImg {
+        width: 120px;
+        height: 120px;
+        margin-top: 3vh;
+    }
+    #Welcome {
+        padding-top: 6vh;
+    }
+    #skills > div img {
+        width: 100px;
+        height: 100px;
+    }
+    .projectContainer {
+        padding: 0.9rem;
+    }
+    .downloadProject button {
+        width: 100%;
+        max-width: 220px;
+        font-size: 0.75rem;
+        padding: 8px 10px;
+    }
+    footer {
+        font-size: 0.65rem;
+    }
+    footer h1, footer h3 {
+        font-size: 0.65rem;
+    }
+}
